@@ -1,0 +1,11 @@
+{
+  "name": "PWA Geolocalización",
+  "short_name": "GeoPWA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5e9",
+  "description": "Aplicación PWA para geolocalización con seguimiento continuo y soporte iOS.",
+  "icons": []
+}
